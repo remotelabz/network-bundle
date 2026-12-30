@@ -6,7 +6,7 @@
         "php": "^7.3|^8.0",
         "jms/serializer": "^3.32",
         "doctrine/orm": "^3.3",
-        "doctrine/persistence": "^3.4",
+        "doctrine/persistence": "^3.4 || ^4.0",
         "doctrine/dbal": "^4.2"
     },
     "require-dev": {
